@@ -1,0 +1,16 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow"><title>LVW Studio</title><link rel="alternate" hreflang="es" href="/lvw-studio-preview/es/"><link rel="alternate" hreflang="nl" href="/lvw-studio-preview/nl/"><link rel="alternate" hreflang="en" href="/lvw-studio-preview/en/"><script>(function(){const base = "/lvw-studio-preview/";
+
+      (function () {
+        var supported = ['es', 'nl', 'en'];
+        var pick = null;
+        try { pick = localStorage.getItem('lvw-lang'); } catch (e) {}
+        if (supported.indexOf(pick) < 0) {
+          var langs = navigator.languages || [navigator.language || ''];
+          for (var i = 0; i < langs.length && !pick; i++) {
+            var c = String(langs[i]).slice(0, 2).toLowerCase();
+            if (supported.indexOf(c) >= 0) pick = c;
+          }
+        }
+        location.replace(base + (supported.indexOf(pick) >= 0 ? pick : 'es') + '/');
+      })();
+    })();</script><noscript><meta http-equiv="refresh" content="0; url=/lvw-studio-preview/es/"></noscript></head><body style="font-family: sans-serif; background: #F5F1E9; color: #302822; padding: 2rem;"><p>LVW Studio</p><ul><li><a href="/lvw-studio-preview/es/" hreflang="es" lang="es">Español</a></li><li><a href="/lvw-studio-preview/nl/" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/lvw-studio-preview/en/" hreflang="en" lang="en">English</a></li></ul></body></html>
